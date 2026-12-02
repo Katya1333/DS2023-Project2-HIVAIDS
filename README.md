@@ -1,5 +1,9 @@
 # DS2023 Project 2
-Binder Link: (https://hub.2i2c.mybinder.org/user/gaayathrimathur-s-in-california-zrogtg5s/voila/render/dashboard_version_2.ipynb?token=DoLpkbzbRhKFD-9GU8-y0g)
+
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/gaayathrimathuria/DS2023-Project2-HIVAIDS/HEAD?urlpath=voila/render/dashboard_version_2.ipynb)
+
+**[Launch the dashboard on Binder](https://mybinder.org/v2/gh/gaayathrimathuria/DS2023-Project2-HIVAIDS/HEAD?urlpath=voila/render/dashboard_version_2.ipynb)**. The first launch after a new commit can take 5–15 minutes while Binder builds the environment. Later launches usually take about a minute.
+
 ## Project Overview 
 
 For our project topic, we decided to look into HIV and AIDS data from California between 2010 to 2023. Our dataset was obtained from the California Department of Public Health and the three CSV's we will be using are linked here. This project falls within the domains of public health, epidemiology, and health data analytics. It uses California HIV and AIDS case data to investigate patterns in disease incidence and how those patterns vary across populations and over time. 
