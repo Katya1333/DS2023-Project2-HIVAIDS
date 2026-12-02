@@ -1,5 +1,5 @@
 # DS2023 Project 2
-
+Binder Link: (https://hub.2i2c.mybinder.org/user/gaayathrimathur-s-in-california-zrogtg5s/voila/render/dashboard_version_2.ipynb?token=DoLpkbzbRhKFD-9GU8-y0g)
 ## Project Overview 
 
 For our project topic, we decided to look into HIV and AIDS data from California between 2010 to 2023. Our dataset was obtained from the California Department of Public Health and the three CSV's we will be using are linked here. This project falls within the domains of public health, epidemiology, and health data analytics. It uses California HIV and AIDS case data to investigate patterns in disease incidence and how those patterns vary across populations and over time. 
